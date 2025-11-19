@@ -1,0 +1,106 @@
+/* ===== Paleta ===== */
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #e2e8f0;
+  --accent: #38bdf8;
+}
+
+/* ===== Modo Claro ===== */
+.light {
+  --bg: #f1f5f9;
+  --card: #fff;
+  --text: #0f172a;
+  --accent: #0ea5e9;
+}
+
+/* ===== Gerais ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  text-align: center;
+  padding: 40px 20px;
+  transition: 0.3s ease;
+}
+
+/* ===== Botão modo claro/escuro ===== */
+.theme-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: var(--card);
+  border: 2px solid var(--accent);
+  border-radius: 50px;
+  padding: 10px 20px;
+  cursor: pointer;
+  color: var(--text);
+  font-weight: bold;
+  transition: 0.3s;
+}
+.theme-btn:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+/* ===== Títulos ===== */
+h1 {
+  color: var(--accent);
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+/* ===== Botões ===== */
+.btn-container {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  width: 100%;
+  max-width: 450px;
+  margin: 0 auto;
+}
+.btn {
+  padding: 16px;
+  background: var(--card);
+  border: 2px solid var(--accent);
+  border-radius: 12px;
+  font-size: 20px;
+  color: var(--text);
+  text-decoration: none;
+  transition: 0.3s;
+}
+.btn:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+/* ===== Conteúdo das páginas ===== */
+.content {
+  max-width: 900px;
+  margin: 20px auto;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.voltar {
+  display: inline-block;
+  margin-bottom: 20px;
+  padding: 10px 16px;
+  background: #1e293b;
+  border: 2px solid #38bdf8;
+  border-radius: 10px;
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.voltar:hover {
+  background: #38bdf8;
+  color: #0f172a;
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fonte de Alimentação (PSU)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <button class="theme-btn" onclick="toggleTheme()">Tema</button>
+
+  <h1>Fonte de Alimentação (PSU)</h1>
+
+  <div class="content">
+    <p>
+   A fonte de alimentação é responsável por converter a voltagem da energia elétrica, que chega pelas tomadas em voltagens menores, capazes de ser suportadas pelos componentes do computador.
+    </p>
+
+    <h2>Características importantes</h2>
+    <ul>
+      <li><strong>Potência (Watts)</strong> — calcule baseado nos componentes (CPU, GPU, etc.).</li>
+      <li><strong>Eficiência (80 PLUS)</strong> — maior eficiência = menos calor e menor consumo.</li>
+      <li><strong>Modularidade</strong> — cabos modulares facilitam organização e airflow.</li>
+      <li><strong>Proteções</strong> — OVP, OCP, SCP, UVP (proteções contra sobretensão, curto, etc.).</li>
+      <li><strong>Conector e compatibilidade</strong> — ATX padrão, conectores PCIe para GPU, etc.</li>
+    </ul>
+
+    <h2>Dicas de escolha</h2>
+    <ul>
+      <li>Soma de potências recomendada: adicionar margem (~20–30%) à potência estimada.</li>
+      <li>Prefira marcas confiáveis e certificações de eficiência.</li>
+      <li>Monitore temperatura e ruído; fontes mais eficientes geralmente são mais silenciosas.</li>
+    </ul>
+  </div>
+
+  <p><a class="btn" href="apresentação.html">Voltar ao Início</a></p>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle('light');
+    }
+  </script>
+</body>
+</html>

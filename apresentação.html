@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apresentação - Hardware</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --accent: #38bdf8;
+      --text: #e2e8f0;
+      --radius: 16px;
+      --transition: 0.3s ease;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    p {
+      max-width: 750px;
+      font-size: 20px;
+      margin-bottom: 50px;
+      line-height: 1.7;
+      opacity: 0.9;
+    }
+
+    .btn-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      width: 100%;
+      max-width: 800px;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .btn {
+      padding: 18px;
+      background: var(--card);
+      border: 2px solid var(--accent);
+      border-radius: var(--radius);
+      color: var(--text);
+      font-size: 18px;
+      font-weight: 600;
+      transition: var(--transition);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    }
+
+    .btn:hover {
+      background: var(--accent);
+      color: var(--bg);
+      transform: translateY(-4px);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.35);
+      cursor: pointer;
+    }
+
+    footer {
+      margin-top: 60px;
+      font-size: 14px;
+      opacity: 0.4;
+    }
+  </style>
+</head>
+<body>
+  <h1>Trabalho de Hardware</h1>
+  <p>
+    Bem-vindo à apresentação completa do nosso projeto sobre componentes de hardware. Utilize os botões abaixo para navegar entre os tópicos e acessar conteúdos detalhados sobre cada parte analisada.
+  </p>
+
+  <div class="btn-container">
+    <a href="cpu.html"><div class="btn">CPU</div></a>
+    <a href="gpu.html"><div class="btn">GPU</div></a>
+    <a href="ram.html"><div class="btn">Memória RAM</div></a>
+    <a href="placa_mae.html"><div class="btn">Placa-Mãe</div></a>
+    <a href="armazenamento.html"><div class="btn">Armazenamento</div></a>
+    <a href="entrada.html"><div class="btn">Entrada</div></a>
+    <a href="saida.html"><div class="btn">Saída</div></a>
+    <a href="fonte.html"><div class="btn">Fonte</div></a>
+  </div>
+
+  <footer>
+    Apresentação Amostra Cultural — Hardware • Codigo desenvolvido por Caio A. Ribeiro e Kevilin Nascimento
+  </footer>
+  <footer>Participantes: Caio, Kevilin, Valentina, Laura, Gabrielly, Gustavo S., Renan, João G. </footer>
+</body>
+</html>
